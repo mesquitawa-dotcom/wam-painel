@@ -6,8 +6,12 @@
 <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
 <meta http-equiv="Pragma" content="no-cache">
 <meta http-equiv="Expires" content="0">
-<title>Painel do dia — 29/10/2026 (v34)</title>
+<title>Painel do dia — 03/12/2026 (v35)</title>
 <!--
+  v35 (03/12/2026) - CONTEUDO derivado do WAM_MESTRE_03-12-2026_v1 (fechamento de 03/12, primeira coleta
+  de insumos). So conteudo (R29): base v34 do repositorio (fbaabdc), bloco style original identico por MD5,
+  mecanica intacta. Encerradas #21, #26 e #53; novas #133 a #137; #8 entra na lista; #26 sai.
+
   v34 (29/10/2026) - CONTEUDO derivado do WAM_MESTRE_28-10-2026_v1 (fechamento de 28/10).
   So conteudo (R29): base v33 do repositorio (803515a), bloco style original identico por MD5,
   mecanica intacta. Encerradas #112, #113 e #115; novas #121 a #132; INV-REFIS absorvido pela #126.
@@ -684,8 +688,8 @@
 
   <header class="top">
     <div>
-      <h1>Painel do dia — quinta, 29/10/2026 <span class="vcarimbo">v34</span></h1>
-      <div class="sub">Derivado do WAM_MESTRE_28-10-2026_v1 (fechamento de 28/10) · marcar aqui alimenta o relato, nunca o mestre</div>
+      <h1>Painel do dia — quinta, 03/12/2026 <span class="vcarimbo">v35</span></h1>
+      <div class="sub">Derivado do WAM_MESTRE_03-12-2026_v1 (fechamento de 03/12) · marcar aqui alimenta o relato, nunca o mestre</div>
     </div>
     <button class="reload" id="reload" title="Recarregar o estado gravado">↻</button>
   </header>
@@ -795,9 +799,15 @@ const TETO = 3;
 const NAT = {prazo:'Prazo fatal', destrava:'Destravador', fin:'Financeiro',
   dep:'Aguarda terceiro', mon:'Monitorar'};
 const META = {
+ '#137':{a:'Perguntar no Inventário em nome de quem fica o cadastro e quem paga até 18/12.', n:'fin', t:"5′", e:'Inventário'},
+ '#136':{a:'Acompanhar, na interface do Inventário, o "de acordo" do Sandro.', n:'dep', e:'Inventário'},
+ '#134':{a:'Confirmar o mês da retirada do RG físico e criar o lembrete.', n:'mon', t:"5′", e:'agenda'},
+ '#133':{a:'Trocar o número na Caixa, na InfinitePay e no Registro.br; depois, nos apps de banco.', n:'fin', t:"30′", e:'apps'},
+ '#91':{a:'Sábado 10h: abrir a posição montada pela IA e escolher 2 ou 3 metas numéricas.', n:'destrava', t:"45′", e:'bloco'},
+ '#135':{a:'Mandar à Dra. Elaine, por WhatsApp, o pedido de simulações oficiais, peças, parecer escrito e honorários por escrito.', n:'prazo', s:'Até sexta', t:"15′", e:'WhatsApp', v:'Sem parecer, a decisão de 10/12 sai no escuro. Nenhum desembolso antes.'},
  '#104':{a:'Achar o comprovante do pagamento de 14/10 (conta, data, valor debitado) — tem de estar em mãos antes da reunião de 05/11.', n:'fin', s:'Antes de 05/11', t:"15′", e:'extrato', v:'Se saiu de conta pessoal, é crédito seu contra o espólio — e precisa estar escrito. O R$ 810,50 de 16/10 e o recibo discriminado seguem abertos.'},
  '#116':{a:'Abrir a página do Google One e ver se renovou em 23/10 e em qual plano; no mesmo bloco, o print do iFood cancelado.', n:'fin', s:'Vencida 22 e 24/10', t:"10′", e:'clique', v:'Até 31/10: Any.do (no computador), Radarbot da outra conta, extrato do cartão e conferir se o Claude é cobrado duas vezes (Play e direto).'},
- '#117':{a:'Mandar à advogada da administradora os 4 comprovantes de 20/10, com o mês na legenda, e pedir o demonstrativo das 2 parcelas antigas.', n:'fin', t:"10′", e:'WhatsApp'},
+ '#117':{a:'Conferir os comprovantes das casas 60 e 61 e do boleto de 07/11; o que faltar, pedir o valor atualizado à advogada.', n:'fin', t:"10′", e:'extrato'},
  '#114':{a:'Na pasta do projeto: apagar as cópias em claude/ e os dois insumos de 20/10; deixar só o mestre e o arquivo novos.', n:'destrava', t:"5′", e:'clique'},
  '#118':{a:'Pedir à MRV, por escrito, a posição do contrato das casas 60 e 61: saldo, parcelas, encargos.', n:'fin', t:"10′", e:'e-mail'},
  '#119':{a:'Conferir se a mensagem de 27/10 ao Dr. Luizmar saiu; se não, mandar — cinco perguntas e o pedido de valor antes de qualquer custo.', n:'dep', s:'Execução suspensa', t:"10′", e:'WhatsApp', v:'A execução foi suspensa por 2 anos, mas a penhora continua: o carro não se vende, não se transfere, não se move, não se desmonta.'},
@@ -808,9 +818,9 @@ const META = {
  '#107':{a:'Apontar onde está o extrato de evolução, se já existe. Se não existe, pedir à Caixa, por escrito: parcelas em aberto, saldo para quitação, mora do boleto e por que o débito automático não roda.', n:'fin', t:"10′", e:'e-mail/app'},
  '#106':{a:'Consultar a FIPE da Spin e pedir avaliação escrita em duas lojas.', n:'fin', s:'Régua nº 2', t:"25′", e:'ligação'},
  '#105':{a:'Achar o valor pago no extrato de jul/2024 e responder ao e-mail de 19/07/2024 pedindo acesso ou estorno.', n:'fin', t:"15′", e:'e-mail'},
- '#111':{a:'Perguntar por escrito, no Inventário: quais certidões a Prefeitura exige para pagar o aluguel — do espólio ou do CPF de Wagner?', n:'prazo', t:"5′", e:'WhatsApp'},
- '#126':{a:'Antes das 10h: decidir, no chat do Inventário, se a procuração ao Dr. Cleiton (com poder de confessar o débito em nome do espólio) pode ser assinada.', n:'prazo', s:'Até 10h', t:"25′", e:'decisão', v:'Corte da assinatura às 18h; o REFIS acaba sexta, 30/10. Confissão de débito não se desfaz. Nada se assina antes da decisão.'},
- '#125':{a:'Às 08h10: mandar à Dra. Bruna a mensagem pronta — versão final do aditivo com a cláusula dos 30% por escrito até 03/11.', n:'prazo', s:'08h10', t:"5′", e:'WhatsApp/e-mail', v:'Hoje também: conferir se herdeiros e Dra. Bruna receberam o PDF. Até sexta: pedidos ao BB e ao Inter, responder ao convite e mover o fechamento de 05/11.'},
+ '#111':{a:'Às 12h: abrir o e-mail de 02/12 e ver quem deu o "de acordo"; lembrete no privado a quem faltou.', n:'prazo', s:'Hoje 12h', t:"10′", e:'e-mail', v:'Mérito do Inventário; atravessa por nome e prazo: o contrato está no seu nome e o IR foi retido no seu CPF.'},
+ '#126':{a:'Decidir se encerra: o IPTU foi pago por terceiro e nada saiu do espólio.', n:'mon', t:"2′", e:'decisão'},
+ '#125':{a:'Decidir se encerra quando a cláusula dos 30% (#84) tiver destino.', n:'dep', t:"2′", e:'decisão'},
  '#132':{a:'Pedir à Dra. Elaine o parecer escrito sobre o Edital 8/2026 e ao Juverlan a resposta — antes de 20/11.', n:'fin', s:'2ª parcela 30/11', t:"10′", e:'WhatsApp', v:'Anotar de qual conta saíram os R$ 192,24. Se foi da sua, é crédito de inventariante.'},
  '#121':{a:'Entrar no Meu INSS, baixar o CNIS e rodar "Simular Aposentadoria" — e pedir o mesmo à Eliziany.', n:'fin', t:"25′", e:'clique'},
  '#127':{a:'Na revisão de 02/11: anotar o dia de vencimento das duas faturas Nubank.', n:'fin', s:'Régua nº 1', t:"5′", e:'app'},
@@ -838,9 +848,9 @@ const META = {
  '#16':{a:'Consultar os três números no TJMT pelo cadastro da Eliziany — custo zero.', n:'destrava', s:'Destrava Cáceres', t:"25′", e:'clique'},
  '#49':{a:'Abrir o extrato da conta da fábrica e anotar data e valor de cada Pix para a Dra. Elaine — o relato diz R$ 1.000; o extrato diz qual valor e desde quando.', n:'fin', t:"25′", e:'concentração'},
  '#101':{a:'Criar o evento recorrente do dia 10 (Dra. Elaine — parcela — conta da fábrica) e abrir o extrato para fixar o valor: R$ 1.000 pelo relato, R$ 1.500 provisório no mestre.', n:'fin', s:'Régua nº 1', t:"5′", e:'clique'},
- '#55':{a:'Cobrar as duas promessas por escrito, com prazo de resposta — e acrescentar a TERCEIRA pergunta: o Refis III/MT alcança os débitos estaduais de MT em nome da Eliziany (Cáceres)?', n:'dep', s:'Aguarda Dra. Elaine', t:"5′", e:'WhatsApp', v:'A terceira pergunta nasceu da interface do Inventário de 30/08: Refis III/MT, adesão até 29/12/2026, alcança débitos vencidos até 31/03/2025. Se alcançar Cáceres, muda o nó de MT inteiro.'},
+ '#55':{a:'Decidir o caminho só com a simulação oficial e o parecer da #135 em mãos.', n:'prazo', s:'Até 10/12', t:"30′", e:'decisão'},
  '#54':{a:'Confirmar no extrato a entrada de ~R$ 65 mil e a posição do saldo de R$ 159 mil.', n:'fin', t:"25′", e:'concentração'},
- '#8':{a:'Levantar o valor atual da parcela do IPTU; se não sair, fixar provisório com data de revisão.', n:'fin', t:"15′", e:'clique'},
+ '#8':{a:'Entrar no 1Doc com o login da Eliziany e abrir o protocolo "Parcelamento" com os quatro pedidos.', n:'destrava', t:"15′", e:'1Doc', v:'Nada se paga antes da simulação escrita. Ao aderir: evento, responsável e canal no mesmo ato.'},
  '#34':{a:'Chamar o Balcão Virtual (08h30–15h) com as 5 perguntas prontas.', n:'dep', s:'Aguarda 3ª Vara', t:"25′", e:'ligação'},
  '#37':{a:'Perguntar à Eliziany se alguém assinou como depositário; guardar a resposta.', n:'mon', t:"5′", e:'conversa'},
  '#38':{a:'Localizar o contrato social e ler o quadro de sócios.', n:'mon', t:"15′", e:'leitura'},
@@ -857,7 +867,7 @@ const META = {
  '#84':{a:'Na mesma mensagem da #104: a cláusula dos 30% será revogada, ressalvada ou mantida? Resposta por escrito.', n:'dep', s:'Junto com #104', t:"5′", e:'WhatsApp'},
  '#83':{a:'Em 05/09: a triagem foi usada ou virou botão morto?', n:'mon', t:"5′", e:'clique'},
  '#65':{a:'Pegar com o Matheus o valor da primeira guia da PA 02/2026.', n:'fin', t:"5′", e:'WhatsApp'},
- '#73':{a:'Abrir o extrato e ver se a guia de R$ 134,34 de 25/10 foi paga. Não foi? Emitir no Regularize e pagar hoje.', n:'prazo', s:'Segura a suspensão', t:"15′", e:'extrato', v:'A execução de Rondônia está suspensa só enquanto a parcela estiver em dia. Depois: nomear responsável e canal no evento do dia 25.'},
+ '#73':{a:'Abrir o Regularize e ver as guias de 25/10 e 25/11. A que não estiver paga: emitir e pagar hoje.', n:'prazo', s:'Segura a suspensão', t:"15′", e:'Regularize', v:'A próxima, 25/12, cai no Paraguai: deixe paga antes de viajar. Falta nomear responsável e canal no evento do dia 25.'},
  '#79':{a:'Eliziany entra no Serasa Minhas Contas, identifica conta e banco e cancela se não reconhecer.', n:'fin', t:"15′", e:'clique'},
  '#78':{a:'No ciclo de 12/09: conferir os dois apps; se os dois ativaram, cancelar um.', n:'mon', t:"15′", e:'clique'},
  '#26':{a:'Pedir a 2ª via da certidão de casamento no cartório.', n:'dep', s:'Cartório', t:"25′", e:'presencial'},
@@ -879,38 +889,68 @@ function selosHtml(m){
 }
 const RANK = ['①','②','③'];
 const vinculoHtml = m => m.v ? `<div class="vinculo">${m.v}</div>` : '';
-const PRIORIDADE_BASE = ['#126','#125','#73'];
+const PRIORIDADE_BASE = ['#73','#111','#135'];
 
 const TITULO = document.title;
 
 const REGUA = [
-  {d:'até 28/10', t:'VENCIDO', x:'#73 guia PGFN de 25/10 sem registro · #84 cláusula dos 30% (53 dias) · #104 comprovante · #109 Kia · #116 Google One e iFood · #119 mensagem ao advogado · #62 teste do painel · #100 consolidação sem data'},
-  {d:'29/10', t:'HOJE', x:'até 10h: #126 decidir a procuração ao Dr. Cleiton (nada se assina antes) · 08h10: #125 mensagem à Dra. Bruna · #73 guia PGFN · 18h: corte da assinatura da Dona Albertina', hoje:true},
-  {d:'30/10', t:'', x:'último dia útil do REFIS de Cáceres · #125 pedidos ao BB e ao Inter, responder ao convite, mover o fechamento de 05/11'},
-  {d:'31/10', t:'', x:'#116 Any.do (antes de 01/11), Radarbot, extrato do cartão, cobrança dupla do Claude · #118 MRV · #120 protestos no CNPJ'},
-  {d:'02/11', t:'', x:'08h10 revisão de crédito: #127 vencimento das faturas Nubank · #128 WA Mesquita'},
-  {d:'03/11', t:'', x:'apontamentos escritos dos herdeiros'},
-  {d:'04/11', t:'', x:'05h30 ler os apontamentos (#125) · #121 CNIS e simulação no Meu INSS'},
-  {d:'05/11', t:'', x:'17h30 reunião do inventário — não assinar o aditivo sem a cláusula por escrito · 09h condomínio sem responsável (#117)'},
-  {d:'06/11', t:'', x:'aviso ao gerente Bradesco · #108 cesta e negativo · #1-bis parcelas 1–11 · #125 registro das decisões'},
-  {d:'11/11', t:'', x:'#122 Prímor por escrito'},
-  {d:'13/11', t:'', x:'#110 data-limite do edital · #111 certidões do aluguel da Prefeitura'},
-  {d:'20/11', t:'', x:'#132 parecer da Dra. Elaine sobre o Edital 8/2026 (2ª parcela em 30/11)'},
-  {d:'~27/11', t:'', x:'#89 expira o token de publicação do painel'},
-  {d:'12/12', t:'', x:'vence o aditivo do aluguel da Prefeitura, no nome pessoal de Wagner (#111)'},
-  {d:'31/12', t:'', x:'certidões limpas — frente aluguel · 20/12 Edital 8/2026 · 29/12 Refis III/MT'}
+  {d:'até 02/12', t:'VENCIDO', x:'#73 guias PGFN de 25/10 e 25/11 sem registro · #126 procuração (29/10) · #121–#124 aposentadoria · #127 e #128 cartões · #132 parecer e 2ª parcela · #110 edital do IPVA · #89 token · #84 cláusula dos 30% · #50 matrículas no ONR'},
+  {d:'03/12', t:'HOJE', x:'#73 conferir as guias no Regularize · 12h: #111 ver quem deu o "de acordo" (e-mail de 02/12)', hoje:true},
+  {d:'04/12', t:'', x:'#135 mensagem à Dra. Elaine · #8 protocolo no 1Doc · protocolo do reajuste do aluguel (#111)'},
+  {d:'05/12', t:'', x:'09h pagar o condomínio — sem responsável (#117) · 10h #91 posição patrimonial'},
+  {d:'06–08/12', t:'', x:'aviso ao gerente do Bradesco (06) · parcela e condomínio vencem (07) · conferir o condomínio (08)'},
+  {d:'10/12', t:'', x:'#55 Refis III de MT — fim da adesão à vista'},
+  {d:'11/12', t:'', x:'#111 3º aditivo do aluguel · #133 fatura da Algar (prevista)'},
+  {d:'12/12', t:'', x:'vence o 2º aditivo do aluguel da Prefeitura, no seu nome (#111)'},
+  {d:'17–19/12', t:'', x:'IPTU 2026 da Dona Albertina (ocupante) · #137 Inviolável: bloqueio em 19/12'},
+  {d:'20–21/12', t:'', x:'#132 teto do Edital 8/2026 · pagamento do Refis III à vista'},
+  {d:'25/12', t:'', x:'#73 guia PGFN de Rondônia — família no Paraguai'},
+  {d:'29–31/12', t:'', x:'Refis III parcelado (29) · REFIS de Cáceres, se confirmado (31) · certidões limpas'}
 ];
 
 const ITENS = [
-  {id:'#126', aba:'wam', ativa:true, tit:'Procuração ao Dr. Cleiton — decidir até as 10h',
-   desc:'Interface do Inventário de 28/10 19:45: a procuração dá poder de CONFESSAR O DÉBITO em nome do espólio — conflito com trilho inviolável do Inventário. Nada se assina antes da sua decisão. Corte da assinatura do IPTU da Rua Dona Albertina: hoje, 18h. O REFIS acaba sexta, 30/10. O mérito é do Inventário; o que atravessa é que confissão não se desfaz.',
-   prazo:'HOJE — decisão até 10h · assinatura até 18h', cor:'vermelho'},
-  {id:'#125', aba:'wam', ativa:true, tit:'Reunião do inventário 05/11 — nove atos',
-   desc:'Teams, 17h30, convite sem resposta e no mesmo horário do fechamento. (1) hoje 08h10: mensagem à Dra. Bruna (texto pronto na página da reunião); (2) hoje: herdeiros e Dra. Bruna receberam o PDF do Bloco IV? os reencaminhamentos de 27/10 parecem ter ido sem anexo; (3) até 30/10: responder ao convite e mover o fechamento de 05/11 para 18h15; (4) até 30/10: pedidos ao BB e ao Inter aos herdeiros; (5) 04/11 05h30: ler os apontamentos; (6) saldo atual do espólio, do extrato; (7) comprovante da #104 em mãos; (8) não assinar no dia sem a cláusula por escrito; (9) 06/11: registro escrito das decisões.',
-   prazo:'Hoje 08h10 · 30/10 · 04/11 · 05/11', cor:'vermelho'},
-  {id:'#132', aba:'wam', tit:'PGFN do espólio — Edital 8/2026: a 2ª parcela está suspensa',
-   desc:'Adesão em 21/10: 143 parcelas, R$ 15.456,37; 1ª de R$ 192,24 paga. A 2ª (30/11) está suspensa até o parecer escrito da Dra. Elaine e a resposta do Juverlan — parcela que não sai pode rescindir a adesão. De qual conta saíram os R$ 192,24? Se da sua, é crédito de inventariante.',
-   prazo:'Parecer até 20/11 · 2ª parcela 30/11', cor:'ambar'},
+  {id:'#73', aba:'wam', ativa:true, tit:'Guias PGFN de Rondônia — 25/10 e 25/11 foram pagas?',
+   desc:'A suspensão da execução depende só da guia mensal em dia. As de 25/10 e 25/11 estão sem registro, e você vai conferir. No Regularize: a que não estiver paga, emitir e pagar. A de 25/12 cai com a família no Paraguai — deixe resolvida antes de viajar.',
+   prazo:'VENCIDAS 25/10 e 25/11 — conferir hoje', cor:'vermelho'},
+  {id:'#111', aba:'wam', ativa:true, tit:'Aluguel da Prefeitura — "de acordo" dos herdeiros hoje às 12h',
+   desc:'Do Inventário (02/12): manifestação enviada em 01/12 com as certidões do locador. Hoje 12h: ver no e-mail de 02/12 quem deu o "de acordo"; quem não respondeu recebe lembrete no privado. Amanhã: protocolo do reajuste. 11/12: 3º aditivo. 12/12: vence o 2º. O IR dos aluguéis foi retido no seu CPF — nada se paga ou move até o parecer do contador.',
+   prazo:'Hoje 12h · 04/12 · 11/12 · 12/12', cor:'vermelho'},
+  {id:'#135', aba:'wam', ativa:true, tit:'Dívida de MT da Eliziany — mensagem à Dra. Elaine até sexta',
+   desc:'O Refis III de MT à vista fecha a adesão em 10/12 (notícias). Estimativa à vista: R$ 68 a 71 mil, sem parecer. Pedir: simulações oficiais (à vista, compensação, transação), as peças, parecer escrito, honorários por escrito antes, as 4 perguntas do insumo de 12/11 e a petição que cancela a penhora R-4 do lote 14. Se já mandou, é só acompanhar.',
+   prazo:'Envio até sexta 04/12 · decisão até 10/12', cor:'vermelho'},
+  {id:'#8', aba:'wam', tit:'Refis de Cáceres — protocolo no 1Doc (lotes da Eliziany)',
+   desc:'Você decidiu aderir (29/10). Prazo possivelmente 31/12 (decreto noticiado). O parcelamento de 2025 não está em dia. No 1Doc, com o login da Eliziany, assunto "Parcelamento": relatório de todos os débitos, situação do parcelamento de 2025, simulações à vista, em 6x e em 12x com honorários, e se a adesão suspende execuções e baixa protestos. Nada se paga antes da simulação escrita.',
+   prazo:'Sexta 04/12 · adesão até 31/12 (a confirmar)', cor:'ambar'},
+  {id:'#55', aba:'wam', tit:'Refis III de MT — decidir o caminho até 10/12',
+   desc:'CDA de R$ 131.761,19 (19/01/2026). À vista estimado em R$ 68 a 71 mil. Seu objetivo: tirar a penhora do lote vendido sem caixa próprio, com o crédito ou o precatório do espólio. Nenhum desembolso antes do parecer (#135). Parcelado: adesão até 29/12.',
+   prazo:'10/12 à vista · 21/12 pagamento · 29/12 parcelado', cor:'vermelho'},
+  {id:'#117', aba:'wam', tit:'Condomínio — casa 60, casa 61 e o boleto de 07/11',
+   desc:'Demonstrativo da advogada (até 04/11): uma parcela de cada casa, 07/2026 — R$ 949,79 (60) e R$ 819,77 (61), honorário de 20%. A levantar: as duas foram pagas? e o boleto de 07/11? Pagar uma casa inteira por vez e pedir a baixa por escrito. Sábado 05/12 é o dia de pagar o mês — falta nomear o responsável (você ou a Eliziany).',
+   prazo:'A levantar · pagar 05/12 · vence 07/12', cor:'vermelho'},
+  {id:'#91', aba:'wam', tit:'Posição patrimonial — sábado 05/12, 10h',
+   desc:'Absorve o pedido de "inteligência financeira" (31/10). A IA monta a posição a partir do mestre (ativos, dívidas, fonte, data, posição líquida); você decide 2 ou 3 metas numéricas do Propósito. Bloco de 45 min.',
+   prazo:'Sábado 05/12, 10h', cor:'ambar'},
+  {id:'#133', aba:'wam', tit:'Celular — trocar o 8216 pelo 1378 e cortar a linha sem uso',
+   desc:'O chip é a 1378. A 8216 está em cadastros antigos (Caixa, InfinitePay, Registro.br) e na conta Algar, sem uso. Ordem: trocar nos cadastros e nos apps (Nubank PF e PJ, Bradesco, Inter, Mercado Pago, gov.br, Google) → só então cancelar a 8216 ou passar a pré-pago → pedir à Algar, por escrito, o valor sem ela → evento da fatura. A fatura de 11/11 (R$ 302,11) foi paga.',
+   prazo:'Até 11/12 — próxima fatura', cor:'ambar'},
+  {id:'#134', aba:'wam', tit:'RG físico — buscar no Poupatempo no dia 23',
+   desc:'O RG digital ficou pronto em 17/11. O físico fica para o dia 23 — confirme o mês e crie o lembrete.',
+   prazo:'Dia 23 — mês a confirmar', cor:'ambar'},
+  {id:'#136', aba:'wam', tit:'Partilha — R$ 110.038,64 e o precatório esperam o Sandro',
+   desc:'Do Inventário (02/12): a cobrança de 02/11 seria abatida na partilha ou na sua parte líquida na 1ª venda; Patrícia de acordo; Sandro sem resposta. Precatório: divisão em três e venda ou cessão, também esperando o Sandro. Nada sai do seu bolso agora.',
+   prazo:'Acompanhar no Inventário', cor:'ambar'},
+  {id:'#137', aba:'wam', tit:'Inviolável — R$ 159,90 vencido em 19/11',
+   desc:'Despesa do espólio. Com 30 dias (19/12) vem bloqueio e cadastro de crédito. Em nome de quem fica o cadastro: a levantar. Abaixo de R$ 200: automatizar ou eliminar.',
+   prazo:'Até 18/12', cor:'ambar'},
+  {id:'#126', aba:'wam', tit:'Procuração ao Dr. Cleiton — candidata a encerrar',
+   desc:'Do Inventário (25/11): o IPTU da Dona Albertina foi pago por terceiro; nada saiu do espólio; o de 2026 vence em 17/12 e é do ocupante. A decisão sobre a procuração (29/10) não tem registro. Encerrar é decisão sua.',
+   prazo:'VENCIDA 29/10 · candidata a encerrar', cor:'ambar'},
+  {id:'#125', aba:'wam', tit:'Reunião do inventário de 05/11 — aconteceu',
+   desc:'Relato de 06/11, sem ata; o Inventário registrou as decisões em 17/11. Pedidos ao BB e ao Inter (30/10): sem execução informada. Candidata a encerrar quando a cláusula dos 30% (#84) tiver destino.',
+   prazo:'Sem prazo novo', cor:'ambar'},
+  {id:'#132', aba:'wam', tit:'PGFN do espólio — Edital 8/2026: a 2ª parcela venceu sem notícia',
+   desc:'Adesão em 21/10: 143 parcelas, R$ 15.456,37; 1ª de R$ 192,24 paga pela conta do espólio. A 2ª (30/11) foi suspensa por decisão interna, mas vence perante a PGFN — sem notícia até 02/12; risco de rescisão. O parecer de 20/11 não tem registro. Teto do edital: 20/12.',
+   prazo:'VENCIDA — parecer 20/11 e 2ª parcela 30/11 · teto 20/12', cor:'vermelho'},
   {id:'#121', aba:'wam', tit:'Aposentadoria — CNIS e simulação (você e Eliziany)',
    desc:'Nenhum número do estudo vale antes disto: tempo, média e data de cada regra. Baixar o CNIS e rodar "Simular Aposentadoria" no Meu INSS; a Eliziany no login dela. Trazer o PDF e o print ao chat do WAM.',
    prazo:'04/11', cor:'ambar'},
@@ -929,12 +969,12 @@ const ITENS = [
   {id:'#128', aba:'wam', tit:'WA Mesquita — classificar a empresa',
    desc:'Não consta no mestre: CNPJ, tipo, função, relação com a fábrica e se recolhe INSS.',
    prazo:'02/11 — provisória', cor:'ambar'},
-  {id:'#129', aba:'wam', tit:'Caixa de ideias — dar destino às 2 anotações',
-   desc:'"Corrigir SMS do meu celular" e "Definir região estratégica para a empresa em Franca". Para cada uma: lista do dia, pendência, parqueada com endereço ou descartada com motivo. Depois, tocar em Arquivar.',
-   prazo:'No fechamento de hoje', cor:'ambar'},
+  {id:'#129', aba:'wam', tit:'Caixa de ideias — 1 anotação sem destino',
+   desc:'"Corrigir SMS do meu celular" virou a #133. Falta "Definir região estratégica para a empresa em Franca" (Operação/Fábrica pela R19). Depois, tocar em Arquivar.',
+   prazo:'Próximo fechamento', cor:'ambar'},
   {id:'#130', aba:'wam', tit:'Caixa de ideias — veredito por uso',
-   desc:'Em 8 dias: 2 anotações, 0 triagens. Decidir manter, ajustar ou abandonar; sim ou não aos três acréscimos (Arquivar, união por identificador, "+ Novo" no foco); e se a caixa substitui o caderno.',
-   prazo:'2º fechamento com a caixa cheia — provisória 06/11', cor:'ambar'},
+   desc:'(c) decidido em 31/10: a caixa é a casa da ideia nova, a qualquer hora. Faltam: (a) veredito por uso — o painel não foi aberto entre 26/10 e 03/12; (b) os três acréscimos (Arquivar, união por identificador, "+ Novo" no foco); (d) a D4 de 20/10.',
+   prazo:'Próximo fechamento', cor:'ambar'},
   {id:'#131', aba:'wam', tit:'Rondônia — evento para o fim da suspensão (~24/10/2028)',
    desc:'Se o parcelamento falhar ou a suspensão vencer sem ninguém olhar, a execução volta em silêncio. Criar o evento de conferência com antecedência.',
    prazo:'Evento até 30/11', cor:'ambar'},
@@ -953,9 +993,6 @@ const ITENS = [
   {id:'#116', aba:'wam', tit:'Assinaturas — Google One e iFood vencidos; Any.do até 31/10',
    desc:'Sem registro: se o Google One renovou em 23/10 e em qual plano (o Premium 2 TB também tem IA do Gemini — preço de imprensa), e a prova do iFood cancelado. Até 31/10: Any.do (Workspace de 2 membros, no computador, antes de 01/11), Radarbot da outra conta, extrato do cartão e — proposta da IA, sem aval — conferir se o Claude é cobrado duas vezes (Play e direto).',
    prazo:'VENCIDA 22 e 24/10 · resto até 31/10', cor:'vermelho'},
-  {id:'#117', aba:'wam', tit:'Condomínio das 2 casas — comprovantes, demonstrativo e responsável',
-   desc:'4 guias recentes pagas em 20/10. Faltam: mandar os comprovantes à advogada da administradora (o prazo dela era 19/10); demonstrativo das 2 parcelas antigas; nomear o responsável (você ou Eliziany) — os eventos dos dias 05 e 08 já existem, mas sem responsável o acordo não está feito. A regra "2 em aberto = vermelho" é proposta da IA, ainda sem seu aval.',
-   prazo:'21/10 comprovantes · 23/10 demonstrativo · responsável antes de 05/11', cor:'vermelho'},
   {id:'#119', aba:'wam', tit:'Citroën — a mensagem ao advogado saiu?',
    desc:'Fato novo: a execução de Rondônia foi SUSPENSA por 2 anos (decisão de 24/10), mas a penhora não foi levantada. A decisão lista só a empresa — o carro está no nome da Eliziany. Mensagem redigida em 27/10, envio não confirmado: por que um carro dela numa execução da empresa · penhora formal ou só restrição · quem é o depositário · como liberar ou vender antes · o que acontece ao fim dos 2 anos — e o valor antes de qualquer custo. Desmontar: a IA divergiu (pode configurar fraude à execução); sem resposta sua. IPVA do Citroën: 2027 em diante não incide (EC 137/2025).',
    prazo:'VENCIDA 27/10 — envio não confirmado', cor:'vermelho'},
@@ -980,9 +1017,6 @@ const ITENS = [
   {id:'#105', aba:'wam', tit:'Curso Mundo Leilão — reembolso ou acesso',
    desc:'Comprado em 19/07/2024; o link oficial de acesso dá erro. Wagner em 13/10: "esse curso é furada". Fato fechado não é papel fechado: (1) valor pago pelo extrato/cartão de jul/2024; (2) responder ao e-mail de 19/07/2024 exigindo acesso ou estorno; (3) sem retorno em 48h, Reclame Aqui. Tarefa de 15 minutos.',
    prazo:'VENCIDA desde 15/10 — sem registro (o relato de 15/10 não a menciona)', cor:'vermelho'},
-  {id:'#111', aba:'wam', tit:'Aluguel da Prefeitura no nome pessoal de Wagner — vence 12/12',
-   desc:'A interface do Inventário de 13/10 registra que o aditivo do aluguel pago pela Prefeitura foi assinado no NOME PESSOAL de Wagner e vence em 12/12. PERGUNTA QUE NENHUM BLOCO FEZ: se o locador é Wagner pessoa física, as certidões que a Prefeitura exige para pagar podem ser as do CPF dele — o mesmo CPF com 13 protestos + 1 PEFIN. Hipótese, não conclusão. Obter por escrito: quais certidões, de quem, e em nome de quem se renova.',
-   prazo:'Resposta escrita até 13/11 · vencimento 12/12', cor:'ambar'},
   {id:'#110', aba:'wam', tit:'Até quando esperar o edital do Acordo Paulista?',
    desc:'Vigia de 28/10: sem edital; o portal do Acordo Paulista não abriu pela 2ª vez seguida. PROPOSTA DA IA, SEM AVAL: sem edital até 13/11, quitar à vista pela CENPROT-SP as CDAs protestadas, EXCETO as do Kia (#109). Decidir também se as buscas bastam ou se você confere o portal uma vez por semana.',
    prazo:'Decidir antes de 13/11 — faltam 15 dias', cor:'ambar'},
@@ -1044,9 +1078,6 @@ const ITENS = [
   {id:'#83', aba:'wam', tit:'A triagem da aba "Por resolver" está sendo usada?',
    desc:'Conferir se virou botão morto. Encerra por evidência de uso, não por opinião sobre o desenho.',
    prazo:'VENCIDA desde 05/09', cor:'vermelho'},
-  {id:'#91', aba:'wam', tit:'Sessão estratégica de sábado — e a colisão do bloco',
-   desc:'Duas entregas: Posição Patrimonial Consolidada (ativos, dívidas, fonte, data, posição líquida) e o Propósito em 2–3 metas numéricas com data. ALERTA REGISTRADO EM 09/09: o alarme de sábado 9h passa a carregar TAMBÉM os seis itens vencidos de 05/09 (#3, #76, #83, #84, #87, #88). Meta-trabalho e execução vencida no mesmo bloco. A decisão é de Wagner: ou a #91 fica com o sábado inteiro e os seis recebem data própria, ou a #91 escorrega.',
-   prazo:'VENCIDA — era sábado 12/09 às 9h e passou sem registro. Não reancorada aqui', cor:'vermelho'},
   {id:'#69', aba:'wam', tit:'SISPAR previdenciário no CPF de Wagner (R$ 276,40)',
    desc:'Venceu em 31/08 sem registro de pagamento. É mensal? está em dia? sai de qual conta? Obrigação pessoal fora do teto de R$ 6.900, e é dívida ativa da União no nome dele.',
    prazo:'VENCIDO desde 31/08 — é dinheiro, não papel', cor:'vermelho'},
@@ -1071,21 +1102,15 @@ const ITENS = [
   {id:'#67', aba:'wam', tit:'Parcelas de 31/07 dos dois SISPAR constam "A vencer"',
    desc:'Confirmar com o Matheus se foram pagas e quantas estão em atraso. Três em atraso rescindem — um parcelamento já caiu assim.',
    prazo:'VENCIDA — era "esta semana" em 21/08', cor:'vermelho'},
-  {id:'#16', aba:'wam', tit:'Consulta no TJMT com os três números de Cáceres',
-   desc:'Caminho gratuito: gov.br ouro da Eliziany por reconhecimento facial. Diz qual processo penhora o lote 16.',
-   prazo:'VENCIDA desde 11/08', cor:'vermelho'},
+  {id:'#16', aba:'wam', tit:'TJMT — falta o 3º número e as peças',
+   desc:'Feito em 12/11: andamento de 2 dos 3 números (foto no Drive). O número da execução de 2004 foi corrigido no mestre; a de 2007 está extinta. Falta: o 3º número (exceção do Sandro), os outros processos da Eliziany e as peças.',
+   prazo:'Parte feita em 12/11', cor:'ambar'},
   {id:'#49', aba:'wam', tit:'Valor E data da parcela da Dra. Elaine — abrir o extrato',
    desc:'RELATO DE 15/10 (Wagner, sem extrato): "Isso ja resolvido. A parcela passou a ser 1000,00". Não diz desde quando nem de onde veio o número. Pela régua do extrato (e a nº 3), o valor só se fixa a partir do extrato; até lá o mestre segue com R$ 1.000 × R$ 1.500 e três datas candidatas. POSIÇÃO DO MESTRE DE 14/10: TRÊS datas candidatas, nenhuma com fonte documental: 14/08 (âncora deste mestre) × 20/08 (P.312 do Inventário) × dia 10 (relato de Wagner, 09/09). Valor: R$ 1.000 × R$ 1.500. O extrato não foi aberto em 09/09 — o número que fecharia isto continua ausente. Origem já confirmada: conta da fábrica, "Retirada de lucros — obrigações", dentro do teto.',
    prazo:'RELATO 15/10: já resolvido, a parcela passou a ser R$ 1.000 · o extrato segue sem abrir — sem fonte, não encerra', cor:'vermelho'},
-  {id:'#55', aba:'wam', tit:'Dra. Elaine — agora são QUATRO perguntas',
-   desc:'(1) decisão da EPE do Sandro; (2) consulta à PGE sobre baixa/extinção do débito antigo — a PGE NUNCA foi consultada; (3) o Refis III/MT alcança os débitos estaduais de MT em nome da Eliziany, em Cáceres?; (4) NOVA em 09/09: qual espólio e qual execução na "defesa do espólio" que ela mesma levantou — ela não consta no mestre como advogada do espólio.',
-   prazo:'VENCIDA desde 14/08 — 26 dias, e a mensagem curta de 09/09 não a carrega', cor:'vermelho'},
   {id:'#54', aba:'wam', tit:'Negócio Jaime — conferir no extrato',
    desc:'Entrada de ~R$ 65.000 (Pix 10/09/2025) e a posição do saldo de R$ 159.000. Prazo contratual de 45–90 dias vencido desde ~nov/2025.',
    prazo:'VENCIDO no contrato há ~10 meses', cor:'vermelho'},
-  {id:'#8',  aba:'wam', tit:'Parcela mensal do IPTU de Cáceres',
-   desc:'Simulações de 29/11/2024: 47× R$ 539,24 ou 47× R$ 364,21, a atualizar. R8 manda levantar OU fixar provisório com data de revisão. HIPÓTESE de 09/09, não confirmada: o "trabalho junto à prefeitura" citado pela Dra. Elaine pode ser este.',
-   prazo:'VENCIDO desde 19/07 — R8 estourada 3×', cor:'vermelho'},
   {id:'#59', aba:'wam', tit:'Criar o projeto "Folhados 00 — Painel"',
    desc:'A interface da Fábrica atravessou em 09/09 SEM o projeto existir: atravessou o formato, não o projeto. Reancorar é decisão de Wagner, não do fechamento.',
    prazo:'VENCIDA desde 01/09', cor:'vermelho'},
@@ -1101,18 +1126,12 @@ const ITENS = [
   {id:'#65', aba:'wam', tit:'Valor da primeira guia da PA 02/2026',
    desc:'Pergunta feita 2× ao Matheus em 21/08 sem resposta. Sem o valor não sai a mensagem nem o pagamento.',
    prazo:'Primeira guia em setembro', cor:'ambar'},
-  {id:'#73', aba:'wam', ativa:true, tit:'Guia PGFN de Rondônia — a de 25/10 foi paga?',
-   desc:'A execução foi suspensa por 2 anos e a PGFN pode retomá-la se o parcelamento falhar: a suspensão depende só desta guia em dia. A de 25/10 (R$ 134,34) está sem registro. Conferir no extrato; não pagou, emitir e pagar hoje. O evento do dia 25 ainda diz "responsável e canal: a definir".',
-   prazo:'VENCIDA 25/10 — sem registro', cor:'vermelho'},
   {id:'#79', aba:'wam', tit:'PIX automático em nome da Eliziany, não reconhecido',
    desc:'Ela entra no Serasa Minhas Contas, identifica conta e banco vinculados, e cancela se não reconhecer.',
    prazo:'O quanto antes', cor:'ambar'},
   {id:'#78', aba:'wam', tit:'PIX automático da SABESP — dois mandatos possíveis',
    desc:'Confirmar se ativou no Inter, no Mercado Pago, nos dois ou em nenhum. Dois ativos = dois débitos, sem compensação.',
    prazo:'Ciclo de 12/09', cor:'ambar'},
-  {id:'#26', aba:'wam', tit:'Certidão de casamento original',
-   desc:'Primeiro elo: certidão → agendamento da 2ª via da CIN → CIN → certidão de nascimento → apostilamento → viagem. RELATO DE 15/10: a viagem ao Paraguai foi cancelada, sem nova data — o fechamento decide se esta cadeia segue ou é parqueada.',
-   prazo:'O quanto antes', cor:'ambar'},
   {id:'#7',  aba:'wam', tit:'Reagendar o atendimento da 2ª via da CIN',
    desc:'Varrer vagas em outras unidades e registrar se a falta era de agosto, de setembro ou de ambos (#27). RELATO DE 15/10: a viagem ao Paraguai foi cancelada, sem nova data — o fechamento decide se este item segue ou é parqueado.',
    prazo:'O quanto antes', cor:'ambar'},
@@ -1171,7 +1190,6 @@ const SEM_DATA = [
   ['#18','BPO — dois estudos: sair sem perder o Conta Azul, e escopo da Eliziany'],
   ['#19','ETH US$ 71,95 no Mercado Livre — rastrear hash e rede'],
   ['#20','Lançamento das dívidas no Conta Azul'],
-  ['#21','Lista completa de exigências do Poupatempo, por escrito, antes de ir (R11)'],
   ['#23','Verificar o sistema de turnos do MigraMóvil'],
   ['#24','Validar ou ajustar a ficha "Paraguai"'],
   ['#25','Decidir sobre a consultoria de trâmite (R$ 210)'],
@@ -1186,9 +1204,8 @@ const SEM_DATA = [
   ['#44','Bradesco/gerente 07/08 — qual parcela foi tratada e qual o resultado, por escrito'],
   ['#46','Responsável e gatilho para o preenchimento diário do registro de calibragem'],
   ['#48','Competência da diligência do Citroën: comarca de Franca × Justiça Federal'],
-  ['#50','Certidões de matrícula M.7.346 e M.7.347 no CRI de Cáceres'],
-  ['#52','Papel do Sandro no processo e o instrumento formal da compensação'],
-  ['#53','Parcelamento citado ao Jaime — qual débito é esse e qual o status'],
+  ['#50','Matrículas 7.347 (lote 16) e 7.346 (lote 14) no ONR — bloco de 13/11, resultado a levantar'],
+  ['#52','Papel do Sandro e a compensação — NÃO formalizada (cessão sem assinatura)'],
   ['#56','Tratamento do crédito remanescente do espólio na PGE'],
   ['#60','Conferir a agenda antiga contra a tabela de pendências'],
   ['#63','Dar ou negar aval à régua candidata R21 — "volume não é memória"'],
@@ -1201,36 +1218,34 @@ const SEM_DATA = [
 
 /* ===== camada integral (v6): urgência e frentes — derivadas do mestre v4 ===== */
 const URG = {
-  '#104':'venc','#84':'venc','#100':'venc','#102':'venc','#73':'venc',
-  '#109':'venc','#116':'venc','#119':'venc','#62':'venc','#117':'venc',
-  '#61':'venc','#47':'venc','#96':'venc','#97':'venc','#98':'venc','#99':'venc',
-  '#95':'venc','#94':'venc','#83':'venc','#76':'venc',
-  '#67':'venc','#16':'venc','#49':'venc','#55':'venc','#12':'venc','#51':'venc',
-  '#54':'venc','#8':'venc','#39':'venc','#40':'venc','#72':'venc',
-  '#75':'venc','#66':'venc','#68':'venc','#69':'venc','#59':'venc',
-  '#101':'venc','#91':'venc','#78':'venc','INV-CND':'venc','INV-AMB':'venc',
-  '#105':'venc','#106':'venc','#107':'venc','#114':'venc',
-  '#126':'hoje','#125':'hoje','#129':'hoje',
-  '#118':'sem7','#120':'sem7','#121':'sem7','#127':'sem7','#128':'sem7',
-  '#132':'dep','#122':'dep','#123':'dep','#124':'dep','#130':'dep','#131':'dep',
-  '#110':'dep','#111':'dep','#108':'dep','#1-bis':'dep','#89':'dep',
-  '#34':'dep','#65':'dep',
-  '#37':'aberto','#38':'aberto','#79':'aberto','#26':'aberto','#7':'aberto'
+  '#104':'venc','#84':'venc','#100':'venc','#102':'venc','#109':'venc','#116':'venc','#119':'venc','#62':'venc',
+  '#61':'venc','#47':'venc','#96':'venc','#97':'venc','#98':'venc','#99':'venc','#95':'venc','#94':'venc',
+  '#83':'venc','#76':'venc','#67':'venc','#16':'venc','#49':'venc','#12':'venc','#51':'venc','#54':'venc',
+  '#39':'venc','#40':'venc','#72':'venc','#75':'venc','#66':'venc','#68':'venc','#69':'venc','#59':'venc',
+  '#101':'venc','#78':'venc','INV-CND':'venc','INV-AMB':'venc','#105':'venc','#106':'venc','#107':'venc','#114':'venc',
+  '#126':'venc','#125':'venc','#129':'venc','#118':'venc','#120':'venc','#121':'venc','#127':'venc','#128':'venc',
+  '#132':'venc','#122':'venc','#123':'venc','#124':'venc','#130':'venc','#110':'venc','#108':'venc','#1-bis':'venc',
+  '#89':'venc',
+  '#73':'hoje','#111':'hoje',
+  '#117':'sem7','#55':'sem7','#8':'sem7','#91':'sem7','#135':'sem7',
+  '#131':'dep','#34':'dep','#65':'dep','#133':'dep','#134':'dep','#136':'dep','#137':'dep',
+  '#37':'aberto','#38':'aberto','#79':'aberto','#7':'aberto'
 };
 const urgDe = it => URG[it.id] || 'aberto';
 const URG_ORDEM = ['venc','hoje','sem7','dep','aberto'];
-const URG_ROTULO = {venc:'Vencidas', hoje:'Vencem hoje — 29/10',
+const URG_ROTULO = {venc:'Vencidas', hoje:'Vencem hoje — 03/12',
   sem7:'Próximos 7 dias', dep:'Acompanhamento / depois com data', aberto:'Sem data fixa'};
 
 const FRENTES = [
-  {k:'inv', n:'Inventário (interface)', ids:['#126','#125','#84','#104','#132','#111','INV-CND','INV-AMB'],
-    extra:'Interface lida — versão de 28/10/2026 19:45. Hoje até 10h: decidir a procuração ao Dr. Cleiton (confessa débito do espólio). Reunião geral em 05/11 com o aditivo na pauta. Resposta à Karla saiu em 27/10, no prazo — os reencaminhamentos parecem ter ido sem o PDF. PGFN do espólio no Edital 8/2026, 2ª parcela suspensa. Pela decisão de 20/10, nada volta do WAM ao Inventário.'},
+  {k:'inv', n:'Inventário (interface)', ids:['#111','#136','#137','#126','#125','#84','#104','#132','INV-CND','INV-AMB'],
+    extra:'Interface lida — versão de 02/12/2026 09:31. Hoje 12h: "de acordo" dos herdeiros (#111). Os R$ 5.073,00 e os R$ 192,24 saíram da conta do espólio. Cobrança de R$ 110.038,64 a abater na sua parte, esperando o Sandro (#136). Inviolável vencida (#137). IPTU da Dona Albertina pago por terceiro (#126).'},
   {k:'bc', n:'Bancos · Caixa e Bradesco', ids:['#107','#108','#1-bis'],
     extra:'PRIMEIRA POSIÇÃO BANCÁRIA COM DOCUMENTO. Caixa: boleto R$ 1.516,88, 22 parcelas restantes por dedução, sempre pago com mora. Bradesco: parcela 12 caiu em 07/10, 60 restantes se as anteriores caíram; conta PJ negativa em R$ 2.163,63 e R$ 898,35 de tarifas de uma vez. Evento mensal do gerente (dia 06, 08h30) criado e CONFERIDO na agenda. Relato de 15/10 (#107): "Sim ja temos essa informação" — sem documento; o mestre segue com a dedução.'},
   {k:'al', n:'Aluguel & nome limpo', ids:['#39','#40','#72','#75','#120','#38','#110','#109'],
     extra:'Dezembro está a 11 semanas e a frente não anda desde 20/08. O que andou em outubro foi PESQUISA: cancelamento de protesto é do devedor, com anuência do credor; IPVA em dívida ativa só por edital — e não há edital de 2026. O alerta diário das 06h50 vigia o edital. Decidir até quando esperar (#110) e separar o Kia (#109).'},
-  {k:'cd', n:'Condomínio & MRV · casas 60/61', ids:['#117','#118']},
-  {k:'as', n:'Assinaturas', ids:['#116']},
+  {k:'cd', n:'Condomínio & MRV · casas 60/61', ids:['#117','#118'],
+    extra:'Demonstrativo até 04/11: casa 60 R$ 949,79 · casa 61 R$ 819,77 · honorário de 20%. Pagamento das duas e do boleto de 07/11: a levantar.'},
+  {k:'as', n:'Assinaturas · celular', ids:['#116','#133']},
   {k:'cc', n:'Cartões · WA Mesquita', ids:['#127','#128'],
     extra:'Política de 21/10: só conta que já existe, um giro por mês, nunca rotativo nem mínimo. Limites: PJ R$ 300 · pessoal R$ 200. Revisão todo dia 02, 08h10.'},
   {k:'ap', n:'Aposentadoria', ids:['#121','#122','#123','#124'],
@@ -1240,18 +1255,19 @@ const FRENTES = [
   {k:'cg', n:'Campo Grande', ids:['#61','#96','#97'],
     extra:'Sem registro desde 01/09. Os 30 dias da PGM terminaram ~26/09; o próximo ato natural é bloqueio de conta por SISBAJUD (R$ 8.366,94 + atualização). O passo 1 continua sendo a #96 — que, pelo relato de 15/10, passa a ser com o escritório do Dr. Luiz (quem atua em MS).'},
   {k:'ro', n:'Rondônia · Citroën', ids:['#73','#119','#131','#47','#98','#34','#37'],
-    extra:'Execução SUSPENSA por 2 anos (decisão de 24/10) — e a suspensão depende só da guia mensal da PGFN (#73), cuja parcela de 25/10 está sem registro. A penhora do Citroën continua. #34 e #37 perderam o risco datado: encerrar é decisão sua.'},
-  {k:'mt', n:'Cáceres · MT', ids:['#16','#49','#55','#54','#8','#12','#51','#101']},
+    extra:'Execução suspensa por 2 anos — e a suspensão depende só da guia mensal. As de 25/10 e 25/11 estão sem registro (#73). A de 25/12 cai com a família no Paraguai. A penhora do Citroën continua.'},
+  {k:'mt', n:'Cáceres · MT', ids:['#135','#55','#8','#16','#54','#49','#12','#51','#101'],
+    extra:'Refis III de MT à vista até 10/12 — sem parecer (#135). A compensação nunca foi formalizada; #53 encerrada. Refis de Cáceres: adesão decidida, protocolo no 1Doc até 04/12 (#8).'},
   {k:'tr', n:'Tributário', ids:['#66','#67','#68','#69','#65'],
     extra:'A janela de opção do regime fechou em 30/09. Relato de 15/10: a conversa com a Prímor não deu fruto e o regime fica como está (Simples), com análise futura SEM data — #57 e #71 continuam abertas no mestre até você confirmar: manter o Simples em 2027?'},
   {k:'ct', n:'Contas & PIX', ids:['#79','#78','#95']},
   {k:'av', n:'Ativo parado · caixa', ids:['#94','#99','#69']},
-  {k:'py', n:'Paraguai', ids:['#26','#7'],
-    extra:'Relato de 15/10: a viagem foi CANCELADA, sem nova data. A #22 e o parqueamento da frente esperam a sua palavra — por decisão, não por abandono.'},
+  {k:'py', n:'Paraguai', ids:['#134','#7'],
+    extra:'Natal e Ano Novo no Paraguai (relato de 03/11). RG digital pronto em 17/11 — #21 e #26 encerradas; falta buscar o físico (#134). #7 é candidata a encerrar.'},
   {k:'mk', n:'Marca · INPI', ids:['#76']},
   {k:'fb', n:'Fábrica', aba:'fabrica', ids:[]},
-  {k:'sy', n:'Sistema & método', ids:['#129','#130','#100','#114','#62','#102','#89','#59','#83','#87','#88','#91'],
-    extra:'Fechamento de 28/10 feito por oito insumos. Ponte do Drive rodando (#113 encerrada) e instruções atualizadas (#112 encerrada). A #100 tem corte em 28/10 e segue sem data. Caixa de ideias: 2 anotações, nenhuma triada.'}
+  {k:'sy', n:'Sistema & método', ids:['#91','#129','#130','#100','#114','#62','#102','#89','#59','#83','#87','#88'],
+    extra:'Fechamento de 03/12 pela primeira coleta de insumos (36 dias, 3 fatias). Painel sem uso de 26/10 a 03/12. A #100 vale só para chats anteriores a 28/10 20:58. A ideia nova vai para a caixa, a qualquer hora.'},
 ];
 let frenteAberta = null;
 
@@ -1296,7 +1312,7 @@ function placarRender(){
   const c = contagens();
   $('#placar').innerHTML =
     `<div class="pz venc"><span class="n">${c.venc}</span><span class="r">vencidas</span></div>`+
-    `<div class="pz hoje"><span class="n">${c.hoje}</span><span class="r">hoje 29/10</span></div>`+
+    `<div class="pz hoje"><span class="n">${c.hoje}</span><span class="r">hoje 03/12</span></div>`+
     `<div class="pz sem7"><span class="n">${c.sem7}</span><span class="r">em 7 dias</span></div>`+
     `<div class="pz trat"><span class="n">${c.trat}</span><span class="r">tratadas</span></div>`;
   const feitasTop = PRIORIDADE_BASE.filter(id=>{
@@ -1309,9 +1325,11 @@ function placarRender(){
 
 /* ===== prioridade/âncora dinâmica ===== */
 const HERO_INFO = {
+  '#135':{p:'o Refis III de MT à vista fecha em 10/12 e a estimativa é de R$ 68 a 71 mil — sem nenhum parecer escrito.', d:'uma decisão de 10/12 com simulação oficial e parecer, em vez de no escuro.'},
+  '#111':{p:'o aluguel que a Prefeitura paga ao espólio está no seu nome e vence em 12/12 — e hoje é o dia de ver quem dos herdeiros concordou com a renovação.', d:'a renovação sem buraco de receita, e o IR do seu CPF tratado pelo contador antes de qualquer pagamento.'},
   '#126':{p:'a procuração dá poder de confessar o débito em nome do espólio — e o próprio Inventário marcou conflito com regra inviolável dele.', d:'o REFIS de Cáceres sem confessar no escuro. Decidir até 10h; nada se assina antes.'},
   '#125':{p:'a reunião de 05/11 tem o aditivo na pauta "com eventual assinatura", e a cláusula dos 30% do salário segue sem resposta escrita.', d:'a última trava da #84: chegar em 05/11 com a cláusula resolvida por escrito — ou não assinar.'},
-  '#73':{p:'a execução de Rondônia está suspensa só enquanto o parcelamento estiver em dia — e a guia de 25/10 está sem registro.', d:'a suspensão de 2 anos. Guia que falta devolve a execução e a penhora ao jogo.'},
+  '#73':{p:'a suspensão de Rondônia vale só enquanto a guia mensal estiver em dia — e as de 25/10 e 25/11 estão sem registro.', d:'a suspensão de 2 anos. Guia que falta devolve a execução e a penhora ao jogo.'},
   '#104':{p:'o boleto foi pago em 14/10 sem comprovante e antes da resposta escrita sobre a cláusula dos 30% — e a conta de origem está em divergência.', d:'o papel do pagamento (comprovante, conta, recibo) e a última trava que resta: não assinar o aditivo sem a #84 por escrito.'},
   '#100':{p:'o relato de 15/10 diz que a consolidação está feita; o mestre de 14/10 ainda a mantém pendente — e o intervalo de 02/09 a 13/10 segue sem fonte no projeto.', d:'a fonte que prove que foi feita, ou a recuperação do intervalo como insumo de decisão.'},
   '#106':{p:'carro novo disputa a mesma caixa que dezembro já prometeu ao nome limpo.', d:'uma decisão por escrito, com número, em vez de uma compra por anúncio.'},
@@ -1404,13 +1422,13 @@ function tempoRender(){
   const pct = d => Math.min(99, Math.max(1,
     Math.round((new Date(d+'T12:00:00-03:00') - ini) / (fim - ini) * 100)));
   const marcos = [
-    {d:'2026-10-25', lb:'25/10', tx:'guia PGFN sem registro', u:'venc', pos:'cima'},
-    {d:'2026-10-30', lb:'30/10', tx:'REFIS Cáceres', u:'sem7', pos:'baixo'},
-    {d:'2026-11-05', lb:'05/11', tx:'reunião do inventário', u:'sem7', pos:'cima'},
-    {d:'2026-11-13', lb:'13/11', tx:'#110 · #111', u:'sem7', pos:'baixo'},
-    {d:'2026-11-30', lb:'30/11', tx:'2ª parcela Edital 8', u:'sem7', pos:'cima'},
+    {d:'2026-11-25', lb:'25/11', tx:'guia PGFN sem registro', u:'venc', pos:'cima'},
+    {d:'2026-12-04', lb:'04/12', tx:'#135 · #8', u:'sem7', pos:'baixo'},
+    {d:'2026-12-10', lb:'10/12', tx:'Refis III MT à vista', u:'sem7', pos:'cima'},
     {d:'2026-12-12', lb:'12/12', tx:'aluguel Prefeitura', u:'sem7', pos:'baixo'},
-    {d:'2026-12-31', lb:'31/12', tx:'certidões limpas', u:'sem7', pos:'cima'}
+    {d:'2026-12-19', lb:'19/12', tx:'Inviolável', u:'sem7', pos:'cima'},
+    {d:'2026-12-25', lb:'25/12', tx:'guia PGFN', u:'sem7', pos:'baixo'},
+    {d:'2026-12-31', lb:'31/12', tx:'Refis Cáceres', u:'sem7', pos:'cima'}
   ];
   let html = '<div class="linha"></div>';
   marcos.forEach(m=>{
@@ -1818,7 +1836,7 @@ $('#copiar').addEventListener('click', ()=>{
       L.push('- '+nome(i)+(comNota&&n?'\n  '+n:'')); });
     L.push('');
   };
-  L.push('RELATO DO DIA — 29/10/2026'); L.push('');
+  L.push('RELATO DO DIA — 03/12/2026'); L.push('');
   grupo('FEITO', s=>s.status==='feito', false);
   grupo('FEITO — TEM CONTEÚDO PARA O MESTRE', s=>s.status==='conteudo', true);
   grupo('NÃO FEITO — COM MOTIVO', s=>s.status==='naofeito', true);
